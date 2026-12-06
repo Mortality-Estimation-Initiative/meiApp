@@ -1,0 +1,39 @@
+Package: meiApp
+Title: MEI Application
+Version: 0.0.0.9000
+Authors@R: 
+    person(given = "Saeed",
+           family = "Rahman",
+           role = c("aut", "cre"),
+           email = "your@email.com")
+Description: A Shiny application built on the phr family of packages
+    (phr, phrutils, phrshiny), following the layout of iphraApp and rhaApp.
+License: MIT + file LICENSE
+Imports: 
+    config,
+    fs,
+    glue,
+    golem,
+    htmltools,
+    jsonlite,
+    phr,
+    phrshiny,
+    phrutils,
+    pkgload,
+    R6,
+    rlang,
+    shiny,
+    shinyFiles,
+    shinyjs,
+    shinyWidgets
+Remotes:
+    impact-initiatives/public_health_resources,
+    impact-initiatives/phrutils,
+    phrshiny=impact-initiatives/phr_shiny@develop
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
