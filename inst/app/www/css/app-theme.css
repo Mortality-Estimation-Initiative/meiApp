@@ -1,0 +1,15 @@
+/*
+ * Application theme, loaded AFTER phrshiny's CSS (set in app_context()$theme$css).
+ *
+ * 1. Re-brand by overriding design tokens (no selectors needed). Main ones:
+ *      --phr-primary  --phr-primary-dark  --phr-primary-soft  --phr-primary-tint
+ *      --phr-secondary --phr-secondary-dark --phr-secondary-tint
+ *      --phr-body (text)  --phr-heading  --phr-surface (page background)
+ *    Full list: system.file("www/css/tokens.css", package = "phrshiny").
+ *    Example:
+ *      :root { --phr-primary: #1B5E9A; --phr-primary-dark: #134670; }
+ *    (Alternatively pass them as app_context()$theme$vars.)
+ *
+ * 2. Style app-only elements below. Prefix classes with your app name
+ *    (e.g. `.myapp-panel`), never `phr-`, and avoid !important.
+ */
